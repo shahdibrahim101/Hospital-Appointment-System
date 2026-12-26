@@ -1,8 +1,73 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="container mt-5">
+
+    <!-- Hero Section -->
+    <div class="p-5 mb-5 text-center bg-primary text-white rounded-3 shadow">
+        <h1 class="display-4 fw-bold">Hospital Appointment System</h1>
+
+        <p class="lead mt-3">
+            Your Health Is Our Priority
+        </p>
+
+        <p class="mb-4">
+            Find the right doctor and book your appointment easily.
+            We are here to make your healthcare experience simple and comfortable.
+        </p>
+
+        <a asp-controller="Doctors" asp-action="Index"
+           class="btn btn-light btn-lg">
+            View Our Doctors
+        </a>
+
+        <a asp-controller="Appointments" asp-action="Index"
+           class="btn btn-outline-light btn-lg ms-2">
+            View Appointments
+        </a>
+    </div>
+
+    <!-- Features Section -->
+    <h2 class="text-center mb-4">Why Choose Us?</h2>
+
+    <div class="row text-center">
+
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 shadow-sm p-3">
+                <div class="card-body">
+                    <h4 class="text-primary">Qualified Doctors</h4>
+                    <p>
+                        Choose from our list of experienced doctors
+                        in different medical specializations.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 shadow-sm p-3">
+                <div class="card-body">
+                    <h4 class="text-primary">Easy Booking</h4>
+                    <p>
+                        Book your appointment easily by selecting
+                        your preferred doctor, date, and time.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 shadow-sm p-3">
+                <div class="card-body">
+                    <h4 class="text-primary">Appointment Management</h4>
+                    <p>
+                        View your appointments and keep track
+                        of your scheduled visits.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
 </div>
